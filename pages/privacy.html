@@ -1,0 +1,238 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Privacy Policy</title>
+        <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+        <link rel="Stylesheet" href="/resources/css/style.css">
+        <link rel="stylesheet" href="/resources/css/project.css">
+        <script src="/resources/js/main.js" async=""></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    </head>
+    <body class="bg-neutral-200 dark:bg-neutral-900 min-h-screen" dir="ltr">
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                function updateTheme(theme) {
+                    var d = document.documentElement;
+                    var c = d.classList;
+
+                    if (theme === 'light') {
+                        c.remove('dark');
+                        c.add('light');
+                        d.style.colorScheme = 'light';
+                        localStorage.setItem('theme', 'light');
+                    } else if (theme === 'dark') {
+                        c.remove('light');
+                        c.add('dark');
+                        d.style.colorScheme = 'dark';
+                        localStorage.setItem('theme', 'dark');
+                    }
+                }
+
+                (function() {
+                    var storedTheme = localStorage.getItem('theme');
+                    if (storedTheme) {
+                        updateTheme(storedTheme);
+                    } else {
+                        updateTheme('dark');
+                    }
+                })();
+
+                document.getElementById('themeToggleBtn').addEventListener('click', function() {
+                    var currentTheme = localStorage.getItem('theme');
+                    if (currentTheme === 'light') {
+                        updateTheme('dark');
+                    } else {
+                        updateTheme('light');
+                    }
+                });
+            });
+
+            window.addEventListener('load', function() {
+                window.scrollTo(0, 0);
+            });
+        </script>
+
+        <nav class="fixed z-[3] w-full top-0 ease-in-out bg-neutral-200 dark:bg-neutral-900">
+            <div class="py-2 px-2 md:px-4 grid grid-cols-[1fr_auto_1fr] w-full">
+                <div class="w-max">
+                    <a href="/">
+                        <div class="hidden md:grid grid-cols-[max-content_max-content] gap-1 text-blue-500 hover:text-blue-700 duration-300 ease-in-out place-items-center cursor-pointer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left w-4 h-4">
+                                <path d="m15 18-6-6 6-6"></path>
+                            </svg>
+                            <span>Home</span>
+                        </div>
+                        <div class="grid md:hidden text-blue-500 hover:text-blue-700 duration-300 ease-in-out place-items-center cursor-pointer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left w-4 h-4">
+                                <path d="m15 18-6-6 6-6"></path>
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+                <div class="grid grid-cols-[repeat(3,max-content)] place-items-center font-semibold">
+                    <span class="text-sky-500">~</span>
+                    <span class="text-orange-500">/</span>
+                    <p class="text-orange-500 max-w-40 md:max-w-none truncate overflow-hidden">Privacy</p>
+                </div>
+                <div class="container3 mx-auto">
+                    <div class="ml-selected">
+                        <div>
+                            <div class="text-zinc-500 dark:text-zinc-400 hover:text-black dark:hover:text-white duration-200 ease-in-out cursor-pointer"
+                                 type="button"
+                                 id="themeToggleBtn"
+                                 aria-haspopup="menu"
+                                 aria-expanded="false"
+                                 data-state="closed">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-moon w-6 h-6">
+                                    <path d="M12 8a2.83 2.83 0 0 0 4 4 4 4 0 1 1-4-4"></path>
+                                    <path d="M12 2v2"></path>
+                                    <path d="M12 20v2"></path>
+                                    <path d="m4.9 4.9 1.4 1.4"></path>
+                                    <path d="m17.7 17.7 1.4 1.4"></path>
+                                    <path d="M2 12h2"></path>
+                                    <path d="M20 12h2"></path>
+                                    <path d="m6.3 17.7-1.4 1.4"></path>
+                                    <path d="m19.1 4.9-1.4 1.4"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-zinc-300 dark:bg-border rounded-xl w-full h-[1px] transition-all duration-500 mx-auto"></div>
+        </nav>
+
+        <main class="content-wrapper p-4 mt-16 max-w-4xl mx-auto">
+            <!-- Divider -->
+            <div class="w-full py-4 grid place-items-center animate__animated animate__fadeIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-slash w-6 h-6 text-gray-300 dark:text-neutral-800 animate__animated animate__rotateIn">
+                    <path d="M22 2 2 22"></path>
+                </svg>
+            </div>
+            <!-- Divider -->
+
+            <section class="mb-4 animate__animated animate__fadeInUp">
+                <div class="p-4">
+                    <h2 class="text-2xl font-semibold text-black dark:text-white mb-2">1. Controller</h2>
+                    <div class="terminal-container">
+                        <div class="terminal-bar">
+                            <span class="circle red"></span>
+                            <span class="circle yellow"></span>
+                            <span class="circle green"></span>
+                        </div>
+                        <div class="cmd-prompt p-4 animate__animated animate__fadeIn text-white">
+                            <div class="terminal-prompt">
+                                Controller@<span style="color: #33CCFF;">Privacy</span>:~$
+                                <span class="cursor">|</span>
+                            </div>
+                            <div class="text-base md:text-lg space-y-2">
+                                <p>
+                                    Samuel Stucki &mdash; Basel, Switzerland
+                                </p>
+                                <p>
+                                    Email: <a href="mailto:samuelstucki4133@gmail.com" class="text-sky-400 hover:underline">samuelstucki4133@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="bg-gray-300 dark:bg-border rounded-xl w-full h-px my-4 animate__animated animate__fadeIn"></div>
+
+            <section class="mb-4 animate__animated animate__fadeInUp">
+                <div class="p-4">
+                    <h2 class="text-2xl font-semibold text-black dark:text-white mb-2">2. Hosting &amp; Data Transfers</h2>
+                    <div class="terminal-container">
+                        <div class="terminal-bar">
+                            <span class="circle red"></span>
+                            <span class="circle yellow"></span>
+                            <span class="circle green"></span>
+                        </div>
+                        <div class="cmd-prompt p-4 animate__animated animate__fadeIn text-white">
+                            <div class="terminal-prompt">
+                                Hosting@<span style="color: #33CCFF;">Privacy</span>:~$
+                                <span class="cursor">|</span>
+                            </div>
+                            <div class="text-base md:text-lg space-y-2">
+                                <p>
+                                    This portfolio is hosted on <span style="color: #33CCFF;">GitHub Pages</span> (GitHub, Inc., USA). When you visit this site, GitHub automatically records standard server log data (such as IP address, date and time of the request, browser type, and operating system) to deliver the pages and ensure stability and security.
+                                </p>
+                                <p>
+                                    Because GitHub and Cloudflare are US-based providers, technical data may be processed in the USA or other countries where appropriate safeguards (such as the Swiss-U.S. Data Privacy Framework or Standard Contractual Clauses) apply.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="bg-gray-300 dark:bg-border rounded-xl w-full h-px my-4 animate__animated animate__fadeIn"></div>
+
+            <section class="mb-4 animate__animated animate__fadeInUp">
+                <div class="p-4">
+                    <h2 class="text-2xl font-semibold text-black dark:text-white mb-2">3. Analytics &amp; Local Storage</h2>
+                    <div class="terminal-container">
+                        <div class="terminal-bar">
+                            <span class="circle red"></span>
+                            <span class="circle yellow"></span>
+                            <span class="circle green"></span>
+                        </div>
+                        <div class="cmd-prompt p-4 animate__animated animate__fadeIn text-white">
+                            <div class="terminal-prompt">
+                                Analytics@<span style="color: #33CCFF;">Privacy</span>:~$
+                                <span class="cursor">|</span>
+                            </div>
+                            <div class="text-base md:text-lg space-y-2">
+                                <p>
+                                    This site uses <span style="color: #33CCFF;">Cloudflare Web Analytics</span> (Cloudflare, Inc., USA) to measure general page views and see which pages are visited most often. It works <strong>without cookies</strong>, without cross-site tracking, and without storing personal profiles or IP addresses. Loading the script from <code>static.cloudflareinsights.com</code> establishes a brief technical connection to Cloudflare servers.
+                                </p>
+                                <p>
+                                    Your light/dark theme preference is stored locally in your browser via <code>localStorage</code>. It never leaves your device and is not used for tracking.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="bg-gray-300 dark:bg-border rounded-xl w-full h-px my-4 animate__animated animate__fadeIn"></div>
+
+            <section class="mb-12 animate__animated animate__fadeInUp">
+                <div class="p-4">
+                    <h2 class="text-2xl font-semibold text-black dark:text-white mb-2">4. Contact &amp; Your Rights</h2>
+                    <div class="terminal-container">
+                        <div class="terminal-bar">
+                            <span class="circle red"></span>
+                            <span class="circle yellow"></span>
+                            <span class="circle green"></span>
+                        </div>
+                        <div class="cmd-prompt p-4 animate__animated animate__fadeIn text-white">
+                            <div class="terminal-prompt">
+                                Rights@<span style="color: #33CCFF;">Privacy</span>:~$
+                                <span class="cursor">|</span>
+                            </div>
+                            <div class="text-base md:text-lg space-y-2">
+                                <p>
+                                    If you contact me by email, your data is used solely to process and respond to your inquiry and is not shared with third parties without your consent.
+                                </p>
+                                <p>
+                                    Under the Swiss Federal Act on Data Protection (<span style="color: #33CCFF;">FADP / DSG</span>) and, where applicable, the GDPR, you have the right to request access to, correction of, or deletion of your personal data, as well as to contact the Swiss Federal Data Protection and Information Commissioner (FDPIC / ED&Ouml;B).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0b6ec7aaa6c24d8e8cfe63f8ae6690a7"}'></script><!-- End Cloudflare Web Analytics -->
+    </body>
+</html>
